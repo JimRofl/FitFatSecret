@@ -1,0 +1,15 @@
+/* The invisible button follows the scale in the original 1330 x 340 wordmark. */
+.logo-wrap{position:relative;display:block;width:clamp(190px,50vw,255px);max-width:100%}
+.logo-wrap .brand-logo-wordmark{width:100%;height:auto}
+.logo-preset{position:absolute;left:28%;top:4%;width:34%;height:92%;padding:0;border:0;border-radius:0;background:transparent!important;box-shadow:none!important;cursor:pointer;appearance:none}
+.logo-preset:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.language-toggle{position:relative;display:block;flex:0 0 60px;width:60px;height:34px;padding:3px;border:1px solid #cbd8d7;border-radius:18px;background:#e8efee;cursor:pointer}
+.language-thumb{display:flex;align-items:center;justify-content:center;width:30px;height:26px;border-radius:14px;background:#fff;color:var(--ink);font-size:12px;font-weight:800;box-shadow:0 1px 3px #0002;transition:transform .16s}
+.language-toggle[aria-checked="true"] .language-thumb{transform:translateX(22px);background:var(--teal);color:#fff}
+.language-toggle:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+#nutritionCards>.metric{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;min-height:100px}
+#nutritionCards>.metric .name,#nutritionCards>.metric .value,#nutritionCards>.metric .desc,#nutritionCards>.metric .tag{margin:0;text-align:center}
+#nutritionCards>.metric .name{overflow-wrap:anywhere}
+.top .brand{flex:1;min-width:0}.top .top-right{gap:8px}
+@media(max-width:420px){.logo-wrap{width:100%;max-width:210px}.brand-logo-wordmark{min-width:0}.top{gap:8px}.brand p{font-size:10px}.fields label{min-height:30px;display:flex;align-items:flex-end}.fields select{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.language-thumb{transition:none}}
